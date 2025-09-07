@@ -1,2 +1,2 @@
-# python-csv-reader
-Explorando o Python pela primeira vez
+# Leitor CSV Python
+Calcula média das notas.
